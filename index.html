@@ -1,24 +1,62 @@
 <!doctype html>
 <html lang="en">
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>potatoPlay — Offline music for Android</title>
-<style>
-  body { margin: 0; background: #000; color: #f5f2ed; font: 1rem system-ui; }
-  main { max-width: 58rem; margin: auto; padding: 5rem 1.5rem; }
-  h1 { font-size: clamp(3rem, 10vw, 6rem); line-height: .95; margin: .4em 0; }
-  p { max-width: 38ch; line-height: 1.6; }
-  .button { display: inline-block; padding: .85rem 1.25rem; border-radius: 2rem;
-            background: #ffc36b; color: #000; font-weight: bold; }
-</style>
-<main>
-  <p>potatoPlay · Android</p>
-  <h1>Your music.<br>On your device.</h1>
-  <p>An offline player for the music you already own. Browse your library,
-     follow timed lyrics, and see what you’ve been listening to.</p>
-  <a class="button" href="https://github.com/oni-chan128/potatoPlay-downloads/releases">
-    View Android releases
-  </a>
-  <p>Android 8.0 or later · No account · No internet permission</p>
-</main>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="potatoPlay is an offline Android music player with timed lyrics and local listening insights.">
+  <meta name="theme-color" content="#09090b">
+  <meta property="og:title" content="potatoPlay — Your music. On your device.">
+  <meta property="og:description" content="An offline Android music player. No account, no streaming, no Internet permission.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://oni-chan128.github.io/potatoPlay-download/">
+  <link rel="canonical" href="https://oni-chan128.github.io/potatoPlay-download/">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <title>potatoPlay — Offline music for Android</title>
+</head>
+<body>
+  <header class="shell top">
+    <a class="wordmark" href="./"><img src="assets/icon.svg" width="38" height="38" alt="">potatoPlay</a>
+    <nav aria-label="Main"><a href="#screens">Screenshots</a><a href="#download">Download</a></nav>
+  </header>
+  <main class="shell">
+    <section class="hero" aria-labelledby="headline">
+      <div class="intro">
+        <p class="eyebrow">Offline music for Android</p>
+        <h1 id="headline">Your music.<br><span>On your device.</span></h1>
+        <p class="lede">Rediscover your local library, follow timed lyrics, and see what you’ve been listening to. Your music and history stay with you.</p>
+        <a class="button" href="#download">Get potatoPlay <span aria-hidden="true">↘</span></a>
+        <p class="fine">Android 8.0+ · No account · No Internet permission</p>
+      </div>
+      <figure class="hero-phone">
+        <img src="assets/now-playing.webp" width="480" height="1040" alt="potatoPlay Now Playing with album artwork, a scrubber and playback controls" fetchpriority="high">
+      </figure>
+    </section>
+    <section id="screens" class="section" aria-labelledby="screens-heading">
+      <p class="eyebrow">A look inside</p>
+      <h2 id="screens-heading">From the library to the last note.</h2>
+      <div class="gallery">
+        <figure>
+          <img src="assets/home.webp" width="480" height="1040" loading="lazy" alt="Home with library filters, Jump back in, and personalized mixes">
+          <figcaption><strong>Home</strong><span>Jump back into tracks and mixes from your own listening.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/queue.webp" width="480" height="1040" loading="lazy" alt="Up Next queue with reorder handles and shuffle controls">
+          <figcaption><strong>Up next</strong><span>Change the order without starting the song over.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/equalizer.webp" width="480" height="1040" loading="lazy" alt="Equalizer with sound presets and individual frequency sliders">
+          <figcaption><strong>Equalizer</strong><span>Adjust the sound for playback in potatoPlay.</span></figcaption>
+        </figure>
+      </div>
+    </section>
+    <section id="download" class="section download" aria-labelledby="download-heading">
+      <p class="eyebrow">Android · v1.1.0</p>
+      <h2 id="download-heading">Take your library with you.</h2>
+      <p id="release-status">The first signed release is being prepared.</p>
+      <a class="button" href="https://github.com/oni-chan128/potatoPlay-download/releases">View GitHub releases <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
+  <footer class="shell foot"><span>potatoPlay · Offline Android music</span><a href="#screens">Back to screenshots ↑</a></footer>
+</body>
 </html>
