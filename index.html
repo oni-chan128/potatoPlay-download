@@ -3,30 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="potatoPlay is an offline-first Android music player with timed lyrics, optional LRCLIB lyric lookup, and local listening insights.">
+  <meta name="description" content="potatoPlay is an offline-first music player for Android and Linux desktop, with timed lyrics, optional LRCLIB lyric lookup, and local listening insights.">
   <meta name="theme-color" content="#09090b">
   <meta property="og:title" content="potatoPlay — Your music. On your device.">
-  <meta property="og:description" content="An offline-first Android music player. No account, no streaming, no trackers; online lyrics are optional.">
+  <meta property="og:description" content="An offline-first music player for Android and Linux desktop. No account, no streaming, no trackers; online lyrics are optional.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://oni-chan128.github.io/potatoPlay-download/">
   <link rel="canonical" href="https://oni-chan128.github.io/potatoPlay-download/">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
-  <title>potatoPlay — Offline music for Android</title>
+  <title>potatoPlay — Offline music for Android and Linux desktop</title>
 </head>
 <body>
   <header class="shell top">
     <a class="wordmark" href="./"><img src="assets/icon.svg" width="38" height="38" alt="">potatoPlay</a>
-    <nav aria-label="Main"><a href="#screens">Screenshots</a><a href="#download">Download</a></nav>
+    <nav aria-label="Main"><a href="#screens">Screenshots</a><a href="#desktop">Desktop</a><a href="#download">Download</a></nav>
   </header>
   <main class="shell">
     <section class="hero" aria-labelledby="headline">
       <div class="intro">
-        <p class="eyebrow">Offline music for Android</p>
+        <p class="eyebrow">Offline music for Android &amp; Linux desktop</p>
         <h1 id="headline">Your music.<br><span>On your device.</span></h1>
         <p class="lede">Rediscover your local library, follow timed lyrics, and see what you’ve been listening to. Your music and history stay with you; missing lyrics can be fetched from LRCLIB over HTTPS and turned off in Settings.</p>
         <a class="button" href="#download">Get potatoPlay <span aria-hidden="true">↘</span></a>
-        <p class="fine">Android 8.0+ · No account · Online lyrics optional</p>
+        <p class="fine">Android 8.0+ · <a href="#desktop">Linux desktop</a> · No account · Online lyrics optional</p>
       </div>
       <figure class="hero-phone">
         <img src="assets/now-playing.webp" width="480" height="1040" alt="potatoPlay Now Playing with album artwork, a scrubber and playback controls" fetchpriority="high">
@@ -50,6 +50,32 @@
         </figure>
       </div>
     </section>
+    <section id="desktop" class="section" aria-labelledby="desktop-heading">
+      <p class="eyebrow">Linux desktop · v0.0.1</p>
+      <h2 id="desktop-heading">The same library, on your desktop.</h2>
+      <p class="lede wide">PotatoPlay Desktop is a native GTK4 player for Linux, written in Rust on GStreamer. It keeps the offline-first promise and drops the folder-only model: browse by artist, album, album artist and genre, with timed lyrics side by side.</p>
+      <ul class="features">
+        <li><strong>Grouped library</strong> — artist, album, album artist, genre, favorites and playlists, plus an optional folder view.</li>
+        <li><strong>Lyrics side by side</strong> — timed LRC and plain lyrics from tags, sidecar files, or optional LRCLIB over HTTPS.</li>
+        <li><strong>Sound shaping</strong> — 10-band equalizer, 8D audio, playback speed, skip silence and a sleep timer.</li>
+        <li><strong>Desktop integration</strong> — MPRIS media controls, session restore, X11 and Wayland.</li>
+        <li><strong>Three looks</strong> — Hybrid, Pure AMOLED and Immersive Glass, light or dark.</li>
+        <li><strong>Local-first</strong> — no account, no streaming, no telemetry; JSON backup and restore.</li>
+      </ul>
+      <div class="desktop-shots">
+        <figure>
+          <img src="assets/desktop-lyrics.webp" width="1302" height="882" loading="lazy" alt="PotatoPlay Desktop playing Coldplay – Yellow with the library and synced lyrics side by side">
+          <figcaption><strong>Library and lyrics</strong><span>Browse the collection with timed lyrics beside the player.</span></figcaption>
+        </figure>
+        <figure>
+          <img src="assets/desktop-search.webp" width="1302" height="882" loading="lazy" alt="PotatoPlay Desktop search for Coldplay – Yellow with synced lyrics">
+          <figcaption><strong>Search</strong><span>Find a track and follow its lyrics as it plays.</span></figcaption>
+        </figure>
+      </div>
+      <p class="fine">Debian/Ubuntu .deb · GTK4 + GStreamer · GPL-3.0-or-later · Debian 13 / Ubuntu 24.04+</p>
+      <a class="button" href="https://github.com/oni-chan128/potatoPlay-download/releases/download/desktop-v0.0.1/potatoPlay-Desktop-0.0.1-amd64.deb">Download for Linux <span aria-hidden="true">↓</span></a>
+      <p class="fine"><a href="https://github.com/oni-chan128/potatoPlay-download/releases/tag/desktop-v0.0.1">Release and checksum</a></p>
+    </section>
     <section id="download" class="section download" aria-labelledby="download-heading">
       <p class="eyebrow">Android · v1.4.0</p>
       <h2 id="download-heading">Take your library with you.</h2>
@@ -58,6 +84,6 @@
       <p class="fine"><a href="https://github.com/oni-chan128/potatoPlay-download/releases/tag/1.4.0">Release and checksum</a></p>
     </section>
   </main>
-  <footer class="shell foot"><span>potatoPlay · Offline Android music</span><a href="#screens">Back to screenshots ↑</a></footer>
+  <footer class="shell foot"><span>potatoPlay · Offline Android and Linux desktop music</span><a href="#screens">Back to screenshots ↑</a></footer>
 </body>
 </html>
