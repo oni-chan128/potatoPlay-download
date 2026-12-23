@@ -31,9 +31,10 @@ h2{font-size:clamp(2rem,4.5vw,3.5rem)}
 .install h3{margin:.1rem 0 .75rem;font-size:1.15rem;letter-spacing:-.02em}
 .install ol{margin:0;padding-left:1.3rem;display:grid;gap:.7rem;color:var(--muted)}
 .install strong,.install em{color:var(--ink);font-style:normal}
+.install li{min-width:0}
 code{font:.9em/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;background:#232128;border:1px solid var(--line);border-radius:.35rem;padding:.08em .35em;color:var(--ink)}
 pre{margin:.5rem 0 0;padding:.7rem .85rem;background:#0e0d11;border:1px solid var(--line);border-radius:.6rem;overflow-x:auto}
-pre code{background:none;border:0;padding:0;white-space:nowrap}
+pre code{background:none;border:0;padding:0;white-space:pre-wrap;overflow-wrap:anywhere}
 .install .fine{margin:.9rem 0 0}
 .button{display:inline-flex;gap:.8rem;align-items:center;padding:.8rem 1.2rem;min-height:44px;border-radius:4rem;background:var(--accent);color:#1c1104;font-weight:750;text-decoration:none}
 .button:hover{background:#ffdb9e}
