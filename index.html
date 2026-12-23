@@ -75,6 +75,18 @@
       <p class="fine">Debian/Ubuntu .deb · GTK4 + GStreamer · GPL-3.0-or-later · Debian 13 / Ubuntu 24.04+</p>
       <a class="button" href="https://github.com/oni-chan128/potatoPlay-download/releases/download/desktop-v0.0.1/potatoPlay-Desktop-0.0.1-amd64.deb">Download for Linux <span aria-hidden="true">↓</span></a>
       <p class="fine"><a href="https://github.com/oni-chan128/potatoPlay-download/releases/tag/desktop-v0.0.1">Release and checksum</a></p>
+      <div class="install" aria-labelledby="install-heading">
+        <h3 id="install-heading">Install on Linux</h3>
+        <ol>
+          <li><strong>Download the package</strong> with the button above, or from the <a href="https://github.com/oni-chan128/potatoPlay-download/releases/tag/desktop-v0.0.1">release page</a>.</li>
+          <li><strong>Install it with apt</strong> so GStreamer plugins and GTK libraries are pulled in automatically:
+            <pre><code>sudo apt install ./potatoPlay-Desktop-0.0.1-amd64.deb</code></pre>
+          </li>
+          <li><strong>Launch potatoPlay</strong> from your app grid or by running <code>potatoplay</code> in a terminal.</li>
+          <li><strong>Pick your music</strong> in <em>Settings → Library → Manage music folders</em> (defaults to <code>~/Music</code>). Lyrics come from tags or sidecar <code>.lrc</code> files; optional LRCLIB lookups live under <em>Settings → Lyrics</em>.</li>
+        </ol>
+        <p class="fine">Optional checksum check: run <code>sha256sum potatoPlay-Desktop-0.0.1-amd64.deb</code> and compare with the release’s <code>SHA256SUMS</code>. Needs Debian 13 / Ubuntu 24.04 or newer with GTK4, libadwaita and GStreamer 1.20+; runs on X11 and Wayland.</p>
+      </div>
     </section>
     <section id="download" class="section download" aria-labelledby="download-heading">
       <p class="eyebrow">Android · v1.4.0</p>
